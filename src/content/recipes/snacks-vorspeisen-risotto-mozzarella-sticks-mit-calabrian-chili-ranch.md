@@ -22,6 +22,7 @@ Eine Arancini-Variante in Mozzarella-Stick-Form: Risotto mit karamellisierten Zw
 ## Eckdaten
 
 - Portionen: ca. 4 als Snack/Vorspeise
+- Ergibt: ca. 30-35 Sticks (ca. 35 g pro Stick, Form ca. 10 x 3 cm); für 8 Personen ca. 60-70 Sticks
 - Kühlzeit: mindestens 1 Stunde
 - Frittier-Temperatur: 325 °F / ca. 160-165 °C
 
